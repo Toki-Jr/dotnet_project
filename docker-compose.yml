@@ -1,0 +1,66 @@
+services:
+
+  database:
+    image: postgres:16-alpine
+    container_name: access-control-db
+    environment:
+      POSTGRES_USER: toky
+      POSTGRES_PASSWORD: toky
+      POSTGRES_DB: AccessControlDb
+    ports:
+      - "5433:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    networks:
+      - access-control-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U toky -d AccessControlDb"]
+      interval: 3s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./MyApp
+      dockerfile: Dockerfile
+    container_name: access-control-api
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: "Host=database;Port=5432;Database=AccessControlDb;Username=toky;Password=toky"
+    ports:
+      - "5082:8080"
+    volumes:
+      - ./MyApp:/app
+      - nuget-cache:/root/.nuget/packages
+    networks:
+      - access-control-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: access-control-web
+    depends_on:
+      - backend
+    environment:
+      VITE_API_URL: http://localhost:5082/api
+    ports:
+      - "5173:5173"
+    volumes:
+      # Monte votre code source React local DANS le conteneur
+      - ./frontend:/app
+      # node_modules isolé dans le conteneur : évite les conflits hôte/conteneur
+      - /app/node_modules
+    networks:
+      - access-control-net
+
+networks:
+  access-control-net:
+    driver: bridge
+
+volumes:
+  db-data:
+  nuget-cache:

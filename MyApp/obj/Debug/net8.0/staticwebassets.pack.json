@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "/app/wwwroot/uploads/locaux/.gitkeep",
+      "PackagePath": "staticwebassets/uploads/locaux/.gitkeep"
+    },
+    {
+      "Id": "/app/wwwroot/uploads/locaux/102589b7-44b8-42c3-928b-078ed3d59cd2.png",
+      "PackagePath": "staticwebassets/uploads/locaux/102589b7-44b8-42c3-928b-078ed3d59cd2.png"
+    },
+    {
+      "Id": "/app/wwwroot/uploads/locaux/517426c5-2df6-49b7-93fd-7ad8027299ce.png",
+      "PackagePath": "staticwebassets/uploads/locaux/517426c5-2df6-49b7-93fd-7ad8027299ce.png"
+    },
+    {
+      "Id": "/app/wwwroot/uploads/locaux/e3ada2e0-3690-4c95-91a3-3b4f41171bae.jpg",
+      "PackagePath": "staticwebassets/uploads/locaux/e3ada2e0-3690-4c95-91a3-3b4f41171bae.jpg"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.MyApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.MyApp.props",
+      "PackagePath": "build\\MyApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.MyApp.props",
+      "PackagePath": "buildMultiTargeting\\MyApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.MyApp.props",
+      "PackagePath": "buildTransitive\\MyApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
