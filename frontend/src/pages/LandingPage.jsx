@@ -1,23 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useTheme } from '@/context/ThemeContext'
 import { Link } from 'react-router'
-import {
-  ShieldCheck,
-  Nfc,
-  Building2,
-  FlaskConical,
-  Server,
-  Archive,
-  Clock,
-  BarChart3,
-  Users,
-  DoorOpen,
-  Menu,
-  X,
-  Sun,
-  Moon,
-  ArrowRight,
-  CheckCircle2,
+import { ShieldCheck, Nfc, Building2, FlaskConical, Server, Archive, Clock, BarChart3, Users, DoorOpen, Menu, X, Sun, Moon, ArrowRight, CheckCircle2,
 } from 'lucide-react'
 
 export default function GardiaLanding() {

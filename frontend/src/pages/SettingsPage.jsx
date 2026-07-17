@@ -2,10 +2,7 @@ import { useState } from 'react'
 import { useAuth } from '@/context/AuthContext'
 import { useTheme } from '@/context/ThemeContext'
 import api from '@/lib/axios'
-import {
-  Sun, Moon, Monitor, User, Lock, ShieldCheck,
-  Loader2, CheckCircle2, Eye, EyeOff, Info
-} from 'lucide-react'
+import { Sun, Moon, Monitor, User, Lock, ShieldCheck, Loader2, CheckCircle2, Eye, EyeOff, Info } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -46,8 +43,8 @@ function ThemeBtn({ label, icon: Icon, active, onClick }) {
 }
 
 export default function ParametresPage() {
-  const { user, logout } = useAuth()
-  const { isDark, toggleTheme, theme, setTheme } = useTheme()
+  const { user } = useAuth()
+  const { isDark, toggleTheme, } = useTheme()
 
   // ── Modifier mot de passe ──
   const [pwForm, setPwForm]     = useState({ actuel: '', nouveau: '', confirm: '' })

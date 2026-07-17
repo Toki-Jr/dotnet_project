@@ -1,28 +1,11 @@
 import { useState, useEffect, useCallback } from 'react'
 import api from '@/lib/axios'
-import {
-  Fingerprint,
-  ScanFace,
-  Trash2,
-  Power,
-  Loader2,
-  UserRound,
-  CheckCircle2,
-  XCircle,
-  Search,
-  ShieldCheck,
-} from 'lucide-react'
+import { Fingerprint, ScanFace, Trash2, Power, Loader2, UserRound, CheckCircle2, XCircle, Search, ShieldCheck,} from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Alert, AlertDescription } from '@/components/ui/alert'
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue,} from '@/components/ui/select'
 
 // Types de biométrie supportés, alignés sur l'enum backend TypeBiometrie
 const TYPES_BIOMETRIE = [

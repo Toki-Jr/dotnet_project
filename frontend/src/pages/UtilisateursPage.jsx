@@ -4,7 +4,6 @@ import { useUtilisateurs } from '@/hooks/useUtilisateurs'
 import { useAuth } from '@/context/AuthContext'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
-import { Badge } from '@/components/ui/badge'
 import api from '@/lib/axios'
 import {
   Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter,
@@ -217,18 +216,6 @@ export default function UtilisateursPage() {
                       {u.statut}
                     </span>
                   </td>
-                  {/* {isAdmin && (
-                    <td className="px-4 py-3">
-                      <div className="flex items-center gap-1 justify-end">
-                        <button onClick={() => ouvrirEdition(u)} className="p-1.5 rounded hover:bg-muted transition-colors">
-                          <Pencil className="w-3.5 h-3.5 text-muted-foreground" />
-                        </button>
-                        <button onClick={() => setASupprimer(u)} className="p-1.5 rounded hover:bg-destructive/10 transition-colors">
-                          <Trash2 className="w-3.5 h-3.5 text-muted-foreground hover:text-destructive" />
-                        </button>
-                      </div>
-                    </td>
-                  )} */}
                   {isAdmin && (
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-1 justify-end">

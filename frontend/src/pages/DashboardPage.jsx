@@ -1,7 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Users, DoorOpen, ShieldAlert, CheckCircle } from 'lucide-react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import api from '@/lib/axios'
 
 const stats = [
   { label: 'Accès aujourd\'hui',  icon: CheckCircle,  color: 'text-green-500',  key: 'accesAujourdhui' },
